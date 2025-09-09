@@ -1,0 +1,38 @@
+.app-container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #28a745;
+  padding: 16px;
+  color: #fff;
+  border-radius: 8px;
+  margin-bottom: 20px;
+
+  h3 {
+    color: #fff !important;
+  }
+}
+
+.form-container {
+  margin-bottom: 20px;
+
+  .ant-form-item {
+    margin-right: 12px;
+  }
+}
+
+.main-content {
+  .ant-table {
+    border-radius: 8px;
+    overflow: hidden;
+  }
+}
